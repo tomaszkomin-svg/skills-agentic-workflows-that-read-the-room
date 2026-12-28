@@ -47,6 +47,6 @@ not support.
 
 Edit only `site/content/github-info.md`. If there is no worthwhile new
 source-backed update, make no edit and call `noop` with a brief reason.
-Otherwise, open one non-draft pull request against `main` using the configured
-safe output, with a concise summary and source links in its description, for
-Mona to review. Never write directly to `main` or modify any other file.
+Otherwise, open one non-draft pull request for Mona to review against `main`
+using the configured safe output, with a concise summary and source links in
+its description. Never write directly to `main` or modify any other file.
